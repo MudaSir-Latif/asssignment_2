@@ -1,0 +1,38 @@
+===== LOG FILE ANALYSIS REPORT =====
+File: application.log
+Analyzed on: Sun, Jul 20, 2025 01:14:54 PM
+Size: 8.0K (4,505 bytes)
+
+MESSAGE COUNTS:
+ERROR: 26 messages
+WARNING: 14 messages
+INFO: 28 messages
+
+TOP 5 ERROR MESSAGES:
+    11 Database
+     5 Invalid
+     5 Failed
+     3 API
+     2 Uncaught
+
+ERROR TIMELINE:
+First error: [2025-07-10 02:14:32] ERROR: Database connection failed: timeout
+Last error:  [2025-07-12 14:03:27] ERROR: Failed to write to disk: Permission denied
+
+Error frequency by hour:
+Note: Time ranges include from first minute to last minute (e.g., 00-04 means 00:00-03:59)
+00-04: ██████ (6)
+04-08: ████ (4)
+08-12: █████ (5)
+12-16: █████ (5)
+16-20: ████ (4)
+20-24: ██ (2)
+
+Error distribution:
+Total errors: 26
+00-04:  23%
+04-08:  15%
+08-12:  19%
+12-16:  19%
+16-20:  15%
+20-24:   7%
